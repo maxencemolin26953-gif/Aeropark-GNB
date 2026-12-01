@@ -5275,7 +5275,31 @@
     "F-HALV": "C25M",
     "F-HRIB": "C525"
   },
-  "parkedAircraft": {},
+  "parkedAircraft": {
+    "A12": {
+      "type": "C650",
+      "reg": "NO-REG",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 16.31,
+        "length": 16.92,
+        "mtow": 10.4,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "lektro": "NIL",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": []
+      },
+      "arr": "2026-12-01T13:14",
+      "dep": "",
+      "autonomous": true,
+      "d5Orientation": null,
+      "comment": "",
+      "forced": false
+    }
+  },
   "aircraftHistory": [
     {
       "type": "C525",
