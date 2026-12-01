@@ -5275,31 +5275,7 @@
     "F-HALV": "C25M",
     "F-HRIB": "C525"
   },
-  "parkedAircraft": {
-    "A12": {
-      "type": "C650",
-      "reg": "NO-REG",
-      "category": "avion",
-      "specs": {
-        "cat": "avion",
-        "span": 16.31,
-        "length": 16.92,
-        "mtow": 10.4,
-        "mototok": "Non renseigné",
-        "gpu": "Non renseigné",
-        "lektro": "NIL",
-        "hydro": "N/A",
-        "parts": "",
-        "incompatiblePush": []
-      },
-      "arr": "2026-12-01T13:14",
-      "dep": "2026-12-01T16:10",
-      "autonomous": true,
-      "d5Orientation": null,
-      "comment": "",
-      "forced": false
-    }
-  },
+  "parkedAircraft": {},
   "aircraftHistory": [
     {
       "type": "C525",
@@ -5406,7 +5382,32 @@
       }
     ],
     "A5": [],
-    "A12": [],
+    "A12": [
+      {
+        "type": "C650",
+        "reg": "NO-REG",
+        "category": "avion",
+        "specs": {
+          "cat": "avion",
+          "span": 16.31,
+          "length": 16.92,
+          "mtow": 10.4,
+          "mototok": "Non renseigné",
+          "gpu": "Non renseigné",
+          "lektro": "NIL",
+          "hydro": "N/A",
+          "parts": "",
+          "incompatiblePush": []
+        },
+        "arr": "2026-12-01T15:14",
+        "dep": "2026-12-01T16:10",
+        "autonomous": true,
+        "d5Orientation": null,
+        "comment": "",
+        "forced": false,
+        "id": "plan_1796130991590_kwb5h"
+      }
+    ],
     "A21": [],
     "A10": [
       {
