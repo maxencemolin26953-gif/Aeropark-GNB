@@ -5274,7 +5274,8 @@
     "LX-ROZ": "F2TH",
     "F-HALV": "C25M",
     "F-HRIB": "C525",
-    "HB-ALN": "AT45"
+    "HB-ALN": "AT45",
+    "N737ER": "B737"
   },
   "parkedAircraft": {},
   "aircraftHistory": [
@@ -5458,6 +5459,32 @@
         "comment": "1 PAX",
         "forced": false,
         "id": "plan_1795076082101_bcydw"
+      }
+    ],
+    "A3": [
+      {
+        "type": "B737",
+        "reg": "N737ER",
+        "category": "avion",
+        "specs": {
+          "cat": "avion",
+          "span": 35.78,
+          "length": 33.62,
+          "mtow": 70.1,
+          "mototok": "Non renseigné",
+          "gpu": "Non renseigné",
+          "lektro": "NIL",
+          "hydro": "N/A",
+          "parts": "",
+          "incompatiblePush": []
+        },
+        "arr": "2026-12-04T12:50",
+        "dep": "2026-12-13T12:00",
+        "autonomous": false,
+        "d5Orientation": null,
+        "comment": "",
+        "forced": false,
+        "id": "plan_1796370150430_b8bb6"
       }
     ]
   }
