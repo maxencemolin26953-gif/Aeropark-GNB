@@ -5273,7 +5273,8 @@
     "F-HYKE": "PC12",
     "LX-ROZ": "F2TH",
     "F-HALV": "C25M",
-    "F-HRIB": "C525"
+    "F-HRIB": "C525",
+    "HB-ALN": "AT45"
   },
   "parkedAircraft": {},
   "aircraftHistory": [
@@ -5379,6 +5380,30 @@
         "d5Orientation": null,
         "comment": "",
         "id": "plan_1793713767616_1kcp5"
+      },
+      {
+        "type": "AT45",
+        "reg": "HB-ALN",
+        "category": "avion",
+        "specs": {
+          "cat": "avion",
+          "span": 24.6,
+          "length": 22.68,
+          "mtow": 18.6,
+          "mototok": "Non renseigné",
+          "gpu": "Non renseigné",
+          "lektro": "NIL",
+          "hydro": "N/A",
+          "parts": "",
+          "incompatiblePush": []
+        },
+        "arr": "2026-12-04T10:05",
+        "dep": "2026-12-04T11:00",
+        "autonomous": true,
+        "d5Orientation": null,
+        "comment": "",
+        "forced": false,
+        "id": "plan_1796370034271_6twtb"
       }
     ],
     "A5": [],
