@@ -5382,30 +5382,6 @@
         "d5Orientation": null,
         "comment": "",
         "id": "plan_1793713672113_w9x5a"
-      },
-      {
-        "type": "TBM9",
-        "reg": "SP-TBM",
-        "category": "avion",
-        "specs": {
-          "cat": "avion",
-          "span": 12.83,
-          "length": 10.73,
-          "mtow": 3.4,
-          "mototok": "Non renseigné",
-          "gpu": "Non renseigné",
-          "lektro": "NIL",
-          "hydro": "N/A",
-          "parts": "",
-          "incompatiblePush": []
-        },
-        "arr": "2026-12-04T16:00",
-        "dep": "2026-12-07T11:45",
-        "autonomous": false,
-        "d5Orientation": null,
-        "comment": "",
-        "forced": false,
-        "id": "plan_1796370227366_ywhf3"
       }
     ],
     "B1": [
