@@ -5277,7 +5277,8 @@
     "HB-ALN": "AT45",
     "N737ER": "B737",
     "SP-TBM": "TBM9",
-    "F-HJPH": "C510"
+    "F-HJPH": "C510",
+    "G-ZABH": "F900"
   },
   "parkedAircraft": {
     "A3": {
@@ -5459,6 +5460,30 @@
         "comment": "",
         "forced": false,
         "id": "plan_1796370034271_6twtb"
+      },
+      {
+        "type": "F900",
+        "reg": "G-ZABH",
+        "category": "avion",
+        "specs": {
+          "cat": "avion",
+          "span": 19.32,
+          "length": 20.21,
+          "mtow": 22.2,
+          "mototok": "Non renseigné",
+          "gpu": "Non renseigné",
+          "lektro": "NIL",
+          "hydro": "N/A",
+          "parts": "",
+          "incompatiblePush": []
+        },
+        "arr": "2026-12-08T16:50",
+        "dep": "2026-12-08T17:50",
+        "autonomous": true,
+        "d5Orientation": null,
+        "comment": "",
+        "forced": false,
+        "id": "plan_1796734457765_ro1ob"
       }
     ],
     "A5": [],
