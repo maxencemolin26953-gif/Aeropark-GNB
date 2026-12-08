@@ -5478,8 +5478,8 @@
           "parts": "",
           "incompatiblePush": []
         },
-        "arr": "2026-12-08T16:30",
-        "dep": "2026-12-08T17:30",
+        "arr": "2026-12-08T17:30",
+        "dep": "2026-12-08T18:30",
         "autonomous": true,
         "d5Orientation": null,
         "comment": "",
