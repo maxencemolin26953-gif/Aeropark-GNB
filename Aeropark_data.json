@@ -5278,7 +5278,8 @@
     "N737ER": "B737",
     "SP-TBM": "TBM9",
     "F-HJPH": "C510",
-    "G-ZABH": "F900"
+    "G-ZABH": "F900",
+    "T7AVB": "B429"
   },
   "parkedAircraft": {
     "A3": {
@@ -5540,6 +5541,32 @@
         "id": "plan_1795076082101_bcydw"
       }
     ],
-    "A3": []
+    "A3": [],
+    "A7": [
+      {
+        "type": "B429",
+        "reg": "T7AVB",
+        "category": "helico",
+        "specs": {
+          "cat": "helico",
+          "span": 11,
+          "length": 13.1,
+          "mtow": 3.1,
+          "mototok": "Non renseigné",
+          "gpu": "Non renseigné",
+          "hydro": "N/A",
+          "parts": "",
+          "gear": "patins",
+          "incompatiblePush": []
+        },
+        "arr": "2026-12-08T16:35",
+        "dep": "2026-12-08T18:50",
+        "autonomous": true,
+        "d5Orientation": null,
+        "comment": "",
+        "forced": false,
+        "id": "plan_1796734515276_0niqj"
+      }
+    ]
   }
 }
