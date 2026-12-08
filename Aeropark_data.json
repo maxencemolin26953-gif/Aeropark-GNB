@@ -5487,7 +5487,32 @@
         "id": "plan_1796734457765_ro1ob"
       }
     ],
-    "A5": [],
+    "A5": [
+      {
+        "type": "GLF4",
+        "reg": "OE-LUX",
+        "category": "avion",
+        "specs": {
+          "cat": "avion",
+          "span": 23.71,
+          "length": 26.91,
+          "mtow": 33.2,
+          "mototok": "Non renseigné",
+          "gpu": "Non renseigné",
+          "lektro": "NIL",
+          "hydro": "N/A",
+          "parts": "",
+          "incompatiblePush": []
+        },
+        "arr": "2026-12-08T16:30",
+        "dep": "2026-12-19T12:00",
+        "autonomous": true,
+        "d5Orientation": null,
+        "comment": "",
+        "forced": false,
+        "id": "plan_1796738128562_0up2g"
+      }
+    ],
     "A12": [
       {
         "type": "C650",
