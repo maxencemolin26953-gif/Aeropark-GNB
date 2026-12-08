@@ -5351,7 +5351,7 @@
       },
       "arr": "2026-12-08T16:30",
       "dep": "2026-12-19T12:00",
-      "autonomous": true,
+      "autonomous": false,
       "d5Orientation": null,
       "comment": "vidange toilette OK  \nRepoussage a faire en A8 par MAM",
       "forced": false,
