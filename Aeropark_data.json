@@ -5332,6 +5332,30 @@
       "comment": "!!! Probable anti-givrage demain matin !!!! (Prévenir un sup)",
       "forced": false,
       "id": "plan_1796711113141_6f7gx"
+    },
+    "A5": {
+      "type": "GLF4",
+      "reg": "OE-LUX",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 23.71,
+        "length": 26.91,
+        "mtow": 33.2,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "lektro": "NIL",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": []
+      },
+      "arr": "2026-12-08T16:30",
+      "dep": "2026-12-19T12:00",
+      "autonomous": true,
+      "d5Orientation": null,
+      "comment": "",
+      "forced": false,
+      "id": "plan_1796738128562_0up2g"
     }
   },
   "aircraftHistory": [
@@ -5487,32 +5511,7 @@
         "id": "plan_1796734457765_ro1ob"
       }
     ],
-    "A5": [
-      {
-        "type": "GLF4",
-        "reg": "OE-LUX",
-        "category": "avion",
-        "specs": {
-          "cat": "avion",
-          "span": 23.71,
-          "length": 26.91,
-          "mtow": 33.2,
-          "mototok": "Non renseigné",
-          "gpu": "Non renseigné",
-          "lektro": "NIL",
-          "hydro": "N/A",
-          "parts": "",
-          "incompatiblePush": []
-        },
-        "arr": "2026-12-08T16:30",
-        "dep": "2026-12-19T12:00",
-        "autonomous": true,
-        "d5Orientation": null,
-        "comment": "",
-        "forced": false,
-        "id": "plan_1796738128562_0up2g"
-      }
-    ],
+    "A5": [],
     "A12": [
       {
         "type": "C650",
