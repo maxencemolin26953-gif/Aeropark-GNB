@@ -5303,6 +5303,33 @@
       "comment": "",
       "forced": false,
       "id": "plan_1796370150430_b8bb6"
+    },
+    "A11": {
+      "type": "C510",
+      "reg": "F-HJPH",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 13.17,
+        "length": 12.37,
+        "mtow": 3.9,
+        "mototok": "Palettes simples",
+        "gpu": "28V",
+        "hydro": "Manip à effectuer par l'équipage",
+        "parts": "",
+        "incompatiblePush": [
+          "TPX 100",
+          "TPX 200"
+        ],
+        "lektro": "C1/C2"
+      },
+      "arr": "2026-12-08T11:00",
+      "dep": "2026-12-09T06:45",
+      "autonomous": false,
+      "d5Orientation": null,
+      "comment": "",
+      "forced": false,
+      "id": "plan_1796711113141_6f7gx"
     }
   },
   "aircraftHistory": [
@@ -5358,33 +5385,6 @@
         "d5Orientation": null,
         "comment": "",
         "id": "plan_1793870154816_s73vq"
-      },
-      {
-        "type": "C510",
-        "reg": "F-HJPH",
-        "category": "avion",
-        "specs": {
-          "cat": "avion",
-          "span": 13.17,
-          "length": 12.37,
-          "mtow": 3.9,
-          "mototok": "Palettes simples",
-          "gpu": "28V",
-          "hydro": "Manip à effectuer par l'équipage",
-          "parts": "",
-          "incompatiblePush": [
-            "TPX 100",
-            "TPX 200"
-          ],
-          "lektro": "C1/C2"
-        },
-        "arr": "2026-12-08T11:00",
-        "dep": "2026-12-09T06:45",
-        "autonomous": false,
-        "d5Orientation": null,
-        "comment": "",
-        "forced": false,
-        "id": "plan_1796711113141_6f7gx"
       }
     ],
     "D2": [
