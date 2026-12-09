@@ -5329,6 +5329,29 @@
       "comment": "vidange toilette OK  \nRepoussage a faire en A8 par MAM",
       "forced": false,
       "id": "plan_1796738128562_0up2g"
+    },
+    "A10": {
+      "type": "CL35",
+      "reg": "NO-REG",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 21,
+        "length": 20.91,
+        "mtow": 18.4,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "lektro": "NIL",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": []
+      },
+      "arr": "2026-12-09T16:20",
+      "dep": "",
+      "autonomous": true,
+      "d5Orientation": null,
+      "comment": "",
+      "forced": false
     }
   },
   "aircraftHistory": [
