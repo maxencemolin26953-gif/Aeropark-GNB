@@ -5279,7 +5279,8 @@
     "SP-TBM": "TBM9",
     "F-HJPH": "C510",
     "G-ZABH": "F900",
-    "T7AVB": "B429"
+    "T7AVB": "B429",
+    "9HCVF": "CL35"
   },
   "parkedAircraft": {
     "A3": {
@@ -5332,7 +5333,7 @@
     },
     "A10": {
       "type": "CL35",
-      "reg": "9",
+      "reg": "9HCVF",
       "category": "avion",
       "specs": {
         "cat": "avion",
