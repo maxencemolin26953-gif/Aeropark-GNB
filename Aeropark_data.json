@@ -5306,33 +5306,6 @@
       "forced": false,
       "id": "plan_1796370150430_b8bb6"
     },
-    "A11": {
-      "type": "C510",
-      "reg": "F-HJPH",
-      "category": "avion",
-      "specs": {
-        "cat": "avion",
-        "span": 13.17,
-        "length": 12.37,
-        "mtow": 3.9,
-        "mototok": "Palettes simples",
-        "gpu": "28V",
-        "hydro": "Manip à effectuer par l'équipage",
-        "parts": "",
-        "incompatiblePush": [
-          "TPX 100",
-          "TPX 200"
-        ],
-        "lektro": "C1/C2"
-      },
-      "arr": "2026-12-08T10:10",
-      "dep": "2026-12-09T06:30",
-      "autonomous": false,
-      "d5Orientation": null,
-      "comment": "!!! Probable anti-givrage demain matin !!!! (Prévenir un sup)",
-      "forced": false,
-      "id": "plan_1796711113141_6f7gx"
-    },
     "A5": {
       "type": "GLF4",
       "reg": "OE-LUX",
@@ -5384,6 +5357,35 @@
       "id": "plan_1795526493722_roscm",
       "stand": "D2",
       "actualDeparture": "2026-11-25T16:20"
+    },
+    {
+      "type": "C510",
+      "reg": "F-HJPH",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 13.17,
+        "length": 12.37,
+        "mtow": 3.9,
+        "mototok": "Palettes simples",
+        "gpu": "28V",
+        "hydro": "Manip à effectuer par l'équipage",
+        "parts": "",
+        "incompatiblePush": [
+          "TPX 100",
+          "TPX 200"
+        ],
+        "lektro": "C1/C2"
+      },
+      "arr": "2026-12-08T10:10",
+      "dep": "2026-12-09T06:30",
+      "autonomous": false,
+      "d5Orientation": null,
+      "comment": "!!! Probable anti-givrage demain matin !!!! (Prévenir un sup)",
+      "forced": false,
+      "id": "plan_1796711113141_6f7gx",
+      "stand": "A11",
+      "actualDeparture": "2026-12-09T06:45"
     }
   ],
   "plannedAircraft": {
