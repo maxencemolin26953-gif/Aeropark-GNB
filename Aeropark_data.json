@@ -5442,7 +5442,7 @@
       },
       {
         "type": "E55P",
-        "reg": "NO-REG",
+        "reg": "CS-PJC",
         "category": "avion",
         "specs": {
           "cat": "avion",
