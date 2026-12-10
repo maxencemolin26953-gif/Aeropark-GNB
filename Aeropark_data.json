@@ -4593,15 +4593,15 @@
       },
       "PC24": {
         "cat": "avion",
-        "span": 17.01,
+        "span": 17,
         "length": 16.86,
         "mtow": 8.3,
         "mototok": "Non renseigné",
         "gpu": "Non renseigné",
-        "lektro": "NIL",
         "hydro": "N/A",
         "parts": "",
-        "incompatiblePush": []
+        "incompatiblePush": [],
+        "lektro": "NIL"
       },
       "PRM1": {
         "cat": "avion",
