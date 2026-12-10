@@ -5659,8 +5659,8 @@
           "parts": "",
           "incompatiblePush": []
         },
-        "arr": "2026-12-11T11:10",
-        "dep": "2026-12-11T12:10",
+        "arr": "2026-12-11T14:10",
+        "dep": "2026-12-11T15:10",
         "autonomous": true,
         "d5Orientation": null,
         "comment": "",
