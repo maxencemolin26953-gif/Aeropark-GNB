@@ -5281,7 +5281,8 @@
     "G-ZABH": "F900",
     "T7AVB": "B429",
     "9HCVF": "CL35",
-    "D-COOL": "PC24"
+    "D-COOL": "PC24",
+    "LX-SFB": "SF50"
   },
   "parkedAircraft": {
     "A3": {
@@ -5464,6 +5465,30 @@
         "comment": "",
         "forced": false,
         "id": "plan_1796908706659_u9nfh"
+      },
+      {
+        "type": "SF50",
+        "reg": "LX-SFB",
+        "category": "avion",
+        "specs": {
+          "cat": "avion",
+          "span": 11.8,
+          "length": 9.36,
+          "mtow": 2.7,
+          "mototok": "Non renseigné",
+          "gpu": "Non renseigné",
+          "lektro": "NIL",
+          "hydro": "N/A",
+          "parts": "",
+          "incompatiblePush": []
+        },
+        "arr": "2026-12-11T13:30",
+        "dep": "2026-12-11T14:30",
+        "autonomous": true,
+        "d5Orientation": null,
+        "comment": "",
+        "forced": false,
+        "id": "plan_1796909092439_po0dz"
       }
     ],
     "D2": [
