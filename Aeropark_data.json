@@ -5439,6 +5439,30 @@
         "d5Orientation": null,
         "comment": "",
         "id": "plan_1793870154816_s73vq"
+      },
+      {
+        "type": "E55P",
+        "reg": "NO-REG",
+        "category": "avion",
+        "specs": {
+          "cat": "avion",
+          "span": 15.91,
+          "length": 15.64,
+          "mtow": 8.2,
+          "mototok": "Non renseigné",
+          "gpu": "Non renseigné",
+          "lektro": "NIL",
+          "hydro": "N/A",
+          "parts": "",
+          "incompatiblePush": []
+        },
+        "arr": "2026-12-11T07:55",
+        "dep": "2026-12-11T08:55",
+        "autonomous": true,
+        "d5Orientation": null,
+        "comment": "",
+        "forced": false,
+        "id": "plan_1796908706659_u9nfh"
       }
     ],
     "D2": [
