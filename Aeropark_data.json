@@ -5330,29 +5330,6 @@
       "comment": "vidange toilette OK  \nRepoussage a faire en A8 par MAM",
       "forced": false,
       "id": "plan_1796738128562_0up2g"
-    },
-    "A10": {
-      "type": "CL35",
-      "reg": "9HCVF",
-      "category": "avion",
-      "specs": {
-        "cat": "avion",
-        "span": 21,
-        "length": 20.91,
-        "mtow": 18.4,
-        "mototok": "Non renseigné",
-        "gpu": "Non renseigné",
-        "lektro": "NIL",
-        "hydro": "N/A",
-        "parts": "",
-        "incompatiblePush": []
-      },
-      "arr": "2026-12-09T18:46",
-      "dep": "2026-12-10T10:00",
-      "autonomous": true,
-      "d5Orientation": null,
-      "comment": "Vidange toilette effectué.",
-      "forced": false
     }
   },
   "aircraftHistory": [
@@ -5410,6 +5387,31 @@
       "id": "plan_1796711113141_6f7gx",
       "stand": "A11",
       "actualDeparture": "2026-12-09T06:45"
+    },
+    {
+      "type": "CL35",
+      "reg": "9HCVF",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 21,
+        "length": 20.91,
+        "mtow": 18.4,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "lektro": "NIL",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": []
+      },
+      "arr": "2026-12-09T18:46",
+      "dep": "2026-12-10T10:00",
+      "autonomous": true,
+      "d5Orientation": null,
+      "comment": "Vidange toilette effectué.",
+      "forced": false,
+      "stand": "A10",
+      "actualDeparture": "2026-12-10T10:00"
     }
   ],
   "plannedAircraft": {
