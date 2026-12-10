@@ -5282,7 +5282,8 @@
     "T7AVB": "B429",
     "9HCVF": "CL35",
     "D-COOL": "PC24",
-    "LX-SFB": "SF50"
+    "LX-SFB": "SF50",
+    "D-AZUR": "E35L"
   },
   "parkedAircraft": {
     "A3": {
@@ -5641,6 +5642,30 @@
         "comment": "1 PAX",
         "forced": false,
         "id": "plan_1795076082101_bcydw"
+      },
+      {
+        "type": "E35L",
+        "reg": "D-AZUR",
+        "category": "avion",
+        "specs": {
+          "cat": "avion",
+          "span": 21.09,
+          "length": 26.33,
+          "mtow": 20,
+          "mototok": "Non renseigné",
+          "gpu": "Non renseigné",
+          "lektro": "NIL",
+          "hydro": "N/A",
+          "parts": "",
+          "incompatiblePush": []
+        },
+        "arr": "2026-12-11T14:10",
+        "dep": "2026-12-11T15:10",
+        "autonomous": true,
+        "d5Orientation": null,
+        "comment": "",
+        "forced": false,
+        "id": "plan_1796909170086_tnsaf"
       }
     ],
     "A3": [],
