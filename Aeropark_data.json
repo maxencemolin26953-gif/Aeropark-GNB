@@ -5336,6 +5336,29 @@
       "comment": "",
       "forced": false,
       "id": "plan_1796909019863_sbjtu"
+    },
+    "A11": {
+      "type": "PC12",
+      "reg": "NO-REG",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 16.25,
+        "length": 14.42,
+        "mtow": 4.7,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "lektro": "NIL",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": []
+      },
+      "arr": "2026-12-14T16:24",
+      "dep": "",
+      "autonomous": true,
+      "d5Orientation": null,
+      "comment": "",
+      "forced": false
     }
   },
   "aircraftHistory": [
