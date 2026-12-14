@@ -5336,29 +5336,6 @@
       "comment": "",
       "forced": false,
       "id": "plan_1796909019863_sbjtu"
-    },
-    "D3": {
-      "type": "DA42",
-      "reg": "NO-REG",
-      "category": "avion",
-      "specs": {
-        "cat": "avion",
-        "span": 13.56,
-        "length": 8.56,
-        "mtow": 1.8,
-        "mototok": "Non renseigné",
-        "gpu": "Non renseigné",
-        "lektro": "NIL",
-        "hydro": "N/A",
-        "parts": "",
-        "incompatiblePush": []
-      },
-      "arr": "2026-12-14T15:55",
-      "dep": "",
-      "autonomous": false,
-      "d5Orientation": null,
-      "comment": "",
-      "forced": false
     }
   },
   "aircraftHistory": [
@@ -5467,6 +5444,31 @@
       "id": "plan_1796370150430_b8bb6",
       "stand": "A3",
       "actualDeparture": "2026-12-13T12:00"
+    },
+    {
+      "type": "DA42",
+      "reg": "NO-REG",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 13.56,
+        "length": 8.56,
+        "mtow": 1.8,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "lektro": "NIL",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": []
+      },
+      "arr": "2026-12-14T15:55",
+      "dep": "",
+      "autonomous": false,
+      "d5Orientation": null,
+      "comment": "",
+      "forced": false,
+      "stand": "D3",
+      "actualDeparture": "2026-12-14T15:55"
     }
   ],
   "plannedAircraft": {
