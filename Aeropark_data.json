@@ -5283,7 +5283,8 @@
     "9HCVF": "CL35",
     "D-COOL": "PC24",
     "LX-SFB": "SF50",
-    "D-AZUR": "E35L"
+    "D-AZUR": "E35L",
+    "F-HILY": "C510"
   },
   "parkedAircraft": {
     "A3": {
@@ -5515,6 +5516,33 @@
         "d5Orientation": null,
         "comment": "",
         "id": "plan_1793713672113_w9x5a"
+      },
+      {
+        "type": "C510",
+        "reg": "F-HILY",
+        "category": "avion",
+        "specs": {
+          "cat": "avion",
+          "span": 13.17,
+          "length": 12.37,
+          "mtow": 3.9,
+          "mototok": "Palettes simples",
+          "gpu": "28V",
+          "hydro": "Manip à effectuer par l'équipage",
+          "parts": "",
+          "incompatiblePush": [
+            "TPX 100",
+            "TPX 200"
+          ],
+          "lektro": "C1/C2"
+        },
+        "arr": "2026-12-14T08:34",
+        "dep": "2026-12-14T16:00",
+        "autonomous": false,
+        "d5Orientation": null,
+        "comment": "",
+        "forced": false,
+        "id": "plan_1797232074547_43gsx"
       }
     ],
     "B1": [
