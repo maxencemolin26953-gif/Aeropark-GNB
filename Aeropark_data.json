@@ -5284,7 +5284,8 @@
     "D-COOL": "PC24",
     "LX-SFB": "SF50",
     "D-AZUR": "E35L",
-    "F-HILY": "C510"
+    "F-HILY": "C510",
+    "S5-BTC": "E35L"
   },
   "parkedAircraft": {
     "A3": {
@@ -5616,6 +5617,30 @@
         "comment": "",
         "forced": false,
         "id": "plan_1796734457765_ro1ob"
+      },
+      {
+        "type": "E35L",
+        "reg": "S5-BTC",
+        "category": "avion",
+        "specs": {
+          "cat": "avion",
+          "span": 21.09,
+          "length": 26.33,
+          "mtow": 20,
+          "mototok": "Non renseigné",
+          "gpu": "Non renseigné",
+          "lektro": "NIL",
+          "hydro": "N/A",
+          "parts": "",
+          "incompatiblePush": []
+        },
+        "arr": "2026-12-14T09:35",
+        "dep": "2026-12-14T10:55",
+        "autonomous": true,
+        "d5Orientation": null,
+        "comment": "Connexion avec hélico FHEGT",
+        "forced": false,
+        "id": "plan_1797232388627_petoj"
       }
     ],
     "A5": [],
