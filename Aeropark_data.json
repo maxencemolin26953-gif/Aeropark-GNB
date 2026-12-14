@@ -5285,7 +5285,8 @@
     "LX-SFB": "SF50",
     "D-AZUR": "E35L",
     "F-HILY": "C510",
-    "S5-BTC": "E35L"
+    "S5-BTC": "E35L",
+    "FHEGT": "EC55"
   },
   "parkedAircraft": {
     "A3": {
@@ -5335,6 +5336,29 @@
       "comment": "vidange toilette OK  ",
       "forced": false,
       "id": "plan_1796738128562_0up2g"
+    },
+    "B3": {
+      "type": "EC55",
+      "reg": "FHEGT",
+      "category": "helico",
+      "specs": {
+        "cat": "helico",
+        "span": 12.6,
+        "length": 14.3,
+        "mtow": 4.8,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": [],
+        "gear": "roues"
+      },
+      "arr": "2026-12-14T07:34",
+      "dep": "",
+      "autonomous": false,
+      "d5Orientation": "Nose In",
+      "comment": "",
+      "forced": true
     }
   },
   "aircraftHistory": [
