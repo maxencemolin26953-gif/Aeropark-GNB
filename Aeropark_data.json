@@ -5312,29 +5312,6 @@
       "comment": "vidange toilette OK  ",
       "forced": false,
       "id": "plan_1796738128562_0up2g"
-    },
-    "B3": {
-      "type": "EC55",
-      "reg": "FHEGT",
-      "category": "helico",
-      "specs": {
-        "cat": "helico",
-        "span": 12.6,
-        "length": 14.3,
-        "mtow": 4.8,
-        "mototok": "Non renseigné",
-        "gpu": "Non renseigné",
-        "hydro": "N/A",
-        "parts": "",
-        "incompatiblePush": [],
-        "gear": "roues"
-      },
-      "arr": "2026-12-14T08:01",
-      "dep": "2026-12-14T10:01",
-      "autonomous": false,
-      "d5Orientation": "Nose Out",
-      "comment": "",
-      "forced": true
     }
   },
   "aircraftHistory": [
@@ -5798,6 +5775,32 @@
         "comment": "",
         "forced": false,
         "id": "plan_1796909019863_sbjtu"
+      }
+    ],
+    "B3": [
+      {
+        "type": "EC55",
+        "reg": "FHEGT",
+        "category": "helico",
+        "specs": {
+          "cat": "helico",
+          "span": 12.6,
+          "length": 14.3,
+          "mtow": 4.8,
+          "mototok": "Non renseigné",
+          "gpu": "Non renseigné",
+          "hydro": "N/A",
+          "parts": "",
+          "incompatiblePush": [],
+          "gear": "roues"
+        },
+        "arr": "2026-12-14T09:01",
+        "dep": "2026-12-14T10:01",
+        "autonomous": false,
+        "d5Orientation": "Nose Out",
+        "comment": "",
+        "forced": true,
+        "id": "plan_1797235349659_5oxxp"
       }
     ]
   }
