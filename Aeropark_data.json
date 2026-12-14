@@ -5312,6 +5312,30 @@
       "comment": "vidange toilette OK  ",
       "forced": false,
       "id": "plan_1796738128562_0up2g"
+    },
+    "D4": {
+      "type": "PC24",
+      "reg": "D-COOL",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 17,
+        "length": 16.86,
+        "mtow": 8.3,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": [],
+        "lektro": "NIL"
+      },
+      "arr": "2026-12-11T10:10",
+      "dep": "2026-12-17T09:00",
+      "autonomous": false,
+      "d5Orientation": null,
+      "comment": "",
+      "forced": false,
+      "id": "plan_1796909019863_sbjtu"
     }
   },
   "aircraftHistory": [
@@ -5751,32 +5775,7 @@
         "id": "plan_1796734515276_0niqj"
       }
     ],
-    "D4": [
-      {
-        "type": "PC24",
-        "reg": "D-COOL",
-        "category": "avion",
-        "specs": {
-          "cat": "avion",
-          "span": 17,
-          "length": 16.86,
-          "mtow": 8.3,
-          "mototok": "Non renseigné",
-          "gpu": "Non renseigné",
-          "hydro": "N/A",
-          "parts": "",
-          "incompatiblePush": [],
-          "lektro": "NIL"
-        },
-        "arr": "2026-12-11T10:10",
-        "dep": "2026-12-17T09:00",
-        "autonomous": false,
-        "d5Orientation": null,
-        "comment": "",
-        "forced": false,
-        "id": "plan_1796909019863_sbjtu"
-      }
-    ],
+    "D4": [],
     "B3": [
       {
         "type": "EC55",
