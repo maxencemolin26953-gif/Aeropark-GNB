@@ -5289,30 +5289,6 @@
     "FHEGT": "EC55"
   },
   "parkedAircraft": {
-    "A3": {
-      "type": "B737",
-      "reg": "N737ER",
-      "category": "avion",
-      "specs": {
-        "cat": "avion",
-        "span": 35.78,
-        "length": 33.62,
-        "mtow": 70.1,
-        "mototok": "Non renseigné",
-        "gpu": "Non renseigné",
-        "lektro": "NIL",
-        "hydro": "N/A",
-        "parts": "",
-        "incompatiblePush": []
-      },
-      "arr": "2026-12-04T12:50",
-      "dep": "2026-12-13T12:00",
-      "autonomous": false,
-      "d5Orientation": null,
-      "comment": "",
-      "forced": false,
-      "id": "plan_1796370150430_b8bb6"
-    },
     "A8": {
       "type": "GLF4",
       "reg": "OE-LUX",
@@ -5441,6 +5417,32 @@
       "forced": false,
       "stand": "A10",
       "actualDeparture": "2026-12-10T10:00"
+    },
+    {
+      "type": "B737",
+      "reg": "N737ER",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 35.78,
+        "length": 33.62,
+        "mtow": 70.1,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "lektro": "NIL",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": []
+      },
+      "arr": "2026-12-04T12:50",
+      "dep": "2026-12-13T12:00",
+      "autonomous": false,
+      "d5Orientation": null,
+      "comment": "",
+      "forced": false,
+      "id": "plan_1796370150430_b8bb6",
+      "stand": "A3",
+      "actualDeparture": "2026-12-13T12:00"
     }
   ],
   "plannedAircraft": {
