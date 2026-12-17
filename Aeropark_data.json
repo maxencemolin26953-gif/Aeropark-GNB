@@ -5305,7 +5305,8 @@
     "D-AZUR": "E35L",
     "F-HILY": "C510",
     "S5-BTC": "E35L",
-    "FHEGT": "EC55"
+    "FHEGT": "EC55",
+    "OY-NRG": "FA6X"
   },
   "parkedAircraft": {
     "A8": {
@@ -5355,6 +5356,33 @@
       "comment": "",
       "forced": false,
       "id": "plan_1796909019863_sbjtu"
+    },
+    "A6": {
+      "type": "FA6X",
+      "reg": "OY-NRG",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 25.9,
+        "length": 25.6,
+        "mtow": 35154,
+        "mototok": "Palettes doubles",
+        "gpu": "28V",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": [
+          "LEKTRO",
+          "TPX 100",
+          "TPX 200"
+        ],
+        "lektro": "NIL"
+      },
+      "arr": "2026-12-17T14:45",
+      "dep": "2026-12-22T10:00",
+      "autonomous": false,
+      "d5Orientation": null,
+      "comment": "",
+      "forced": false
     }
   },
   "aircraftHistory": [
