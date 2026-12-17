@@ -5306,7 +5306,8 @@
     "F-HILY": "C510",
     "S5-BTC": "E35L",
     "FHEGT": "EC55",
-    "OY-NRG": "FA6X"
+    "OY-NRG": "FA6X",
+    "I-FIFO": "C510"
   },
   "parkedAircraft": {
     "A8": {
@@ -5872,7 +5873,35 @@
         "id": "plan_1796734515276_0niqj"
       }
     ],
-    "D4": [],
+    "D4": [
+      {
+        "type": "C510",
+        "reg": "I-FIFO",
+        "category": "avion",
+        "specs": {
+          "cat": "avion",
+          "span": 13.17,
+          "length": 12.37,
+          "mtow": 3.9,
+          "mototok": "Palettes simples",
+          "gpu": "28V",
+          "hydro": "Manip à effectuer par l'équipage",
+          "parts": "",
+          "incompatiblePush": [
+            "TPX 100",
+            "TPX 200"
+          ],
+          "lektro": "C1/C2"
+        },
+        "arr": "2026-12-18T08:00",
+        "dep": "2026-12-18T17:00",
+        "autonomous": false,
+        "d5Orientation": null,
+        "comment": "",
+        "forced": false,
+        "id": "plan_1797527803811_njila"
+      }
+    ],
     "B3": [
       {
         "type": "EC55",
