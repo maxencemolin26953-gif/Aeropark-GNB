@@ -3576,12 +3576,15 @@
         "span": 23.71,
         "length": 26.91,
         "mtow": 33.2,
-        "mototok": "Non renseigné",
-        "gpu": "Non renseigné",
-        "lektro": "NIL",
-        "hydro": "N/A",
+        "mototok": "Palettes doubles",
+        "gpu": "400Hz",
+        "hydro": "Déconnexion du compas en retirant la goupille",
         "parts": "",
-        "incompatiblePush": []
+        "incompatiblePush": [
+          "TPX 100",
+          "TPX 200"
+        ],
+        "lektro": "NIL"
       },
       "GLF5": {
         "cat": "avion",
