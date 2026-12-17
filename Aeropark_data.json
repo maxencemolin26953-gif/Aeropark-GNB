@@ -5307,7 +5307,8 @@
     "S5-BTC": "E35L",
     "FHEGT": "EC55",
     "OY-NRG": "FA6X",
-    "I-FIFO": "C510"
+    "I-FIFO": "C510",
+    "OO-WEG": "PC12"
   },
   "parkedAircraft": {
     "A8": {
@@ -5926,6 +5927,32 @@
         "comment": "",
         "forced": true,
         "id": "plan_1797235349659_5oxxp"
+      }
+    ],
+    "D5": [
+      {
+        "type": "PC12",
+        "reg": "OO-WEG",
+        "category": "avion",
+        "specs": {
+          "cat": "avion",
+          "span": 16.25,
+          "length": 14.42,
+          "mtow": 4.7,
+          "mototok": "Non renseigné",
+          "gpu": "Non renseigné",
+          "lektro": "NIL",
+          "hydro": "N/A",
+          "parts": "",
+          "incompatiblePush": []
+        },
+        "arr": "2026-12-18T18:10",
+        "dep": "2026-12-21T08:35",
+        "autonomous": false,
+        "d5Orientation": "Nose In",
+        "comment": "",
+        "forced": false,
+        "id": "plan_1797527881443_bhuia"
       }
     ]
   }
