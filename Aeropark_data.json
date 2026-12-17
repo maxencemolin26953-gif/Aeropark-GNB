@@ -5849,14 +5849,14 @@
     ],
     "A3": [
       {
-        "type": "PC12",
-        "reg": "OO-WEG",
+        "type": "GA7",
+        "reg": "NO-REG",
         "category": "avion",
         "specs": {
           "cat": "avion",
-          "span": 16.25,
-          "length": 14.42,
-          "mtow": 4.7,
+          "span": 11.22,
+          "length": 8.75,
+          "mtow": 1.7,
           "mototok": "Non renseigné",
           "gpu": "Non renseigné",
           "lektro": "NIL",
