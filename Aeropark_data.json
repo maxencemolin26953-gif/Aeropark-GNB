@@ -5847,7 +5847,32 @@
         "id": "plan_1796909170086_tnsaf"
       }
     ],
-    "A3": [],
+    "A3": [
+      {
+        "type": "PC12",
+        "reg": "OO-WEG",
+        "category": "avion",
+        "specs": {
+          "cat": "avion",
+          "span": 16.25,
+          "length": 14.42,
+          "mtow": 4.7,
+          "mototok": "Non renseigné",
+          "gpu": "Non renseigné",
+          "lektro": "NIL",
+          "hydro": "N/A",
+          "parts": "",
+          "incompatiblePush": []
+        },
+        "arr": "2026-12-18T18:10",
+        "dep": "2026-12-21T08:35",
+        "autonomous": false,
+        "d5Orientation": null,
+        "comment": "",
+        "forced": false,
+        "id": "plan_1797528108468_9awok"
+      }
+    ],
     "A7": [
       {
         "type": "B429",
