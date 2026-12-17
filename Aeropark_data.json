@@ -5932,7 +5932,7 @@
     "D5": [
       {
         "type": "PC12",
-        "reg": "OO-WEG",
+        "reg": "OE-ETH",
         "category": "avion",
         "specs": {
           "cat": "avion",
