@@ -5320,7 +5320,8 @@
     "FHEGT": "EC55",
     "OY-NRG": "FA6X",
     "I-FIFO": "C510",
-    "OO-WEG": "PC12"
+    "OO-WEG": "PC12",
+    "IFITO": "C510"
   },
   "parkedAircraft": {
     "A8": {
@@ -5372,6 +5373,32 @@
       "autonomous": false,
       "d5Orientation": null,
       "comment": "vidange toilette faite le 17/12 -T",
+      "forced": false
+    },
+    "D3": {
+      "type": "C510",
+      "reg": "IFITO",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 13.17,
+        "length": 12.37,
+        "mtow": 3.9,
+        "mototok": "Palettes simples",
+        "gpu": "28V",
+        "hydro": "Manip à effectuer par l'équipage",
+        "parts": "",
+        "incompatiblePush": [
+          "TPX 100",
+          "TPX 200"
+        ],
+        "lektro": "C1/C2"
+      },
+      "arr": "2026-12-18T09:00",
+      "dep": "2026-12-18T18:00",
+      "autonomous": false,
+      "d5Orientation": null,
+      "comment": "",
       "forced": false
     }
   },
