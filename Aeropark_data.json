@@ -5260,6 +5260,18 @@
           "TPX 200"
         ],
         "lektro": "NIL"
+      },
+      "GA7C": {
+        "cat": "avion",
+        "span": 31.4,
+        "length": 33.5,
+        "mtow": 45177,
+        "mototok": "Palettes doubles",
+        "gpu": "28V",
+        "hydro": "",
+        "parts": "",
+        "incompatiblePush": [],
+        "lektro": "NIL"
       }
     },
     "pushTractors": {
