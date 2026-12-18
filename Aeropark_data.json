@@ -5310,7 +5310,6 @@
     "SP-TBM": "TBM9",
     "F-HJPH": "C510",
     "G-ZABH": "F900",
-    "9HCVF": "CL35",
     "D-COOL": "PC24",
     "LX-SFB": "SF50",
     "D-AZUR": "E35L",
@@ -5320,7 +5319,8 @@
     "OO-WEG": "PC12",
     "T7-AVB": "B429",
     "I-FITO": "C510",
-    "F-HEGT": "EC55"
+    "F-HEGT": "EC55",
+    "9H-CVF": "CL35"
   },
   "parkedAircraft": {
     "A8": {
