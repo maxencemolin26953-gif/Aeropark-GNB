@@ -5318,10 +5318,9 @@
     "S5-BTC": "E35L",
     "FHEGT": "EC55",
     "OY-NRG": "FA6X",
-    "I-FIFO": "C510",
     "OO-WEG": "PC12",
-    "IFITO": "C510",
-    "T7-AVB": "B429"
+    "T7-AVB": "B429",
+    "I-FITO": "C510"
   },
   "parkedAircraft": {
     "A8": {
