@@ -5310,7 +5310,6 @@
     "SP-TBM": "TBM9",
     "F-HJPH": "C510",
     "G-ZABH": "F900",
-    "T7AVB": "B429",
     "9HCVF": "CL35",
     "D-COOL": "PC24",
     "LX-SFB": "SF50",
@@ -5321,7 +5320,8 @@
     "OY-NRG": "FA6X",
     "I-FIFO": "C510",
     "OO-WEG": "PC12",
-    "IFITO": "C510"
+    "IFITO": "C510",
+    "T7-AVB": "B429"
   },
   "parkedAircraft": {
     "A8": {
