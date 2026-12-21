@@ -5320,7 +5320,8 @@
     "T7-AVB": "B429",
     "I-FITO": "C510",
     "F-HEGT": "EC55",
-    "9H-CVF": "CL35"
+    "9H-CVF": "CL35",
+    "T7-CLB": "GALX"
   },
   "parkedAircraft": {
     "A6": {
@@ -5348,6 +5349,29 @@
       "autonomous": false,
       "d5Orientation": null,
       "comment": "vidange toilette faite le 17/12 -T",
+      "forced": false
+    },
+    "A4": {
+      "type": "GALX",
+      "reg": "T7-CLB",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 17.71,
+        "length": 18.99,
+        "mtow": 16.2,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "lektro": "NIL",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": []
+      },
+      "arr": "2026-12-21T07:24",
+      "dep": "2026-12-26T15:00",
+      "autonomous": false,
+      "d5Orientation": null,
+      "comment": "vidange toilette faite partiellement: avion vidé mais rinçage et plein eau bleue impossible a l'arrivée cause glace, a faire au départ, rinçage 5L puis remplissage 8L eau bleue- MAM",
       "forced": false
     }
   },
