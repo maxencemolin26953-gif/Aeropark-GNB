@@ -5322,7 +5322,8 @@
     "F-HEGT": "EC55",
     "9H-CVF": "CL35",
     "T7-CLB": "GALX",
-    "M-YULI": "A319"
+    "M-YULI": "A319",
+    "N47VW": "F2TH"
   },
   "parkedAircraft": {
     "A6": {
@@ -5393,6 +5394,32 @@
       },
       "arr": "2026-12-19T14:59",
       "dep": "2026-12-25T10:00",
+      "autonomous": false,
+      "d5Orientation": null,
+      "comment": "",
+      "forced": false
+    },
+    "A8": {
+      "type": "F2TH",
+      "reg": "N47VW",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 19.32,
+        "length": 20.21,
+        "mtow": 19.2,
+        "mototok": "Palettes doubles",
+        "gpu": "Non renseigné",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": [
+          "TPX 100",
+          "TPX 200"
+        ],
+        "lektro": "NIL"
+      },
+      "arr": "2026-12-19T16:00",
+      "dep": "2026-12-26T09:00",
       "autonomous": false,
       "d5Orientation": null,
       "comment": "",
