@@ -5324,7 +5324,8 @@
     "T7-CLB": "GALX",
     "M-YULI": "A319",
     "N47VW": "F2TH",
-    "CSCHR": "CL35"
+    "CSCHR": "CL35",
+    "D-AFLY": "F900"
   },
   "parkedAircraft": {
     "A4": {
@@ -5420,6 +5421,29 @@
       "autonomous": true,
       "d5Orientation": null,
       "comment": "GPU",
+      "forced": false
+    },
+    "A10": {
+      "type": "F900",
+      "reg": "D-AFLY",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 19.32,
+        "length": 20.21,
+        "mtow": 22.2,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "lektro": "NIL",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": []
+      },
+      "arr": "2026-12-22T18:19",
+      "dep": "2026-12-23T08:00",
+      "autonomous": true,
+      "d5Orientation": null,
+      "comment": "Vidange toilette OK , possible eau bleu au départ ",
       "forced": false
     }
   },
