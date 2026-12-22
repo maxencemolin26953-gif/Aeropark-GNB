@@ -5323,7 +5323,8 @@
     "9H-CVF": "CL35",
     "T7-CLB": "GALX",
     "M-YULI": "A319",
-    "N47VW": "F2TH"
+    "N47VW": "F2TH",
+    "CSCHR": "CL35"
   },
   "parkedAircraft": {
     "A4": {
@@ -5419,6 +5420,29 @@
       "autonomous": true,
       "d5Orientation": null,
       "comment": "GPU",
+      "forced": false
+    },
+    "A10": {
+      "type": "CL35",
+      "reg": "CSCHR",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 21,
+        "length": 20.91,
+        "mtow": 18.4,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "lektro": "NIL",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": []
+      },
+      "arr": "2026-12-22T12:17",
+      "dep": "",
+      "autonomous": true,
+      "d5Orientation": null,
+      "comment": "",
       "forced": false
     }
   },
