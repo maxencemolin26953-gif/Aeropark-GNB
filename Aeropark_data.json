@@ -5327,31 +5327,7 @@
     "CSCHR": "CL35",
     "D-AFLY": "F900"
   },
-  "parkedAircraft": {
-    "A10": {
-      "type": "F900",
-      "reg": "D-AFLY",
-      "category": "avion",
-      "specs": {
-        "cat": "avion",
-        "span": 19.32,
-        "length": 20.21,
-        "mtow": 22.2,
-        "mototok": "Non renseigné",
-        "gpu": "Non renseigné",
-        "lektro": "NIL",
-        "hydro": "N/A",
-        "parts": "",
-        "incompatiblePush": []
-      },
-      "arr": "2026-12-22T18:19",
-      "dep": "2026-12-23T08:00",
-      "autonomous": true,
-      "d5Orientation": null,
-      "comment": "Vidange toilette OK , possible eau bleu au départ ",
-      "forced": false
-    }
-  },
+  "parkedAircraft": {},
   "aircraftHistory": [
     {
       "type": "C525",
@@ -5745,6 +5721,31 @@
       "forced": false,
       "stand": "A8",
       "actualDeparture": "2026-12-26T09:00"
+    },
+    {
+      "type": "F900",
+      "reg": "D-AFLY",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 19.32,
+        "length": 20.21,
+        "mtow": 22.2,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "lektro": "NIL",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": []
+      },
+      "arr": "2026-12-22T18:19",
+      "dep": "2026-12-23T08:00",
+      "autonomous": true,
+      "d5Orientation": null,
+      "comment": "Vidange toilette OK , possible eau bleu au départ ",
+      "forced": false,
+      "stand": "A10",
+      "actualDeparture": "2026-12-23T08:00"
     }
   ],
   "plannedAircraft": {
