@@ -5327,31 +5327,7 @@
     "CSCHR": "CL35",
     "D-AFLY": "F900"
   },
-  "parkedAircraft": {
-    "A9": {
-      "type": "E35L",
-      "reg": "NO-REG",
-      "category": "avion",
-      "specs": {
-        "cat": "avion",
-        "span": 21.09,
-        "length": 26.33,
-        "mtow": 20,
-        "mototok": "Non renseigné",
-        "gpu": "Non renseigné",
-        "lektro": "NIL",
-        "hydro": "N/A",
-        "parts": "",
-        "incompatiblePush": []
-      },
-      "arr": "2026-12-31T10:44",
-      "dep": "",
-      "autonomous": true,
-      "d5Orientation": null,
-      "comment": "",
-      "forced": false
-    }
-  },
+  "parkedAircraft": {},
   "aircraftHistory": [
     {
       "type": "C525",
@@ -5770,6 +5746,31 @@
       "forced": false,
       "stand": "A10",
       "actualDeparture": "2026-12-23T08:00"
+    },
+    {
+      "type": "E35L",
+      "reg": "NO-REG",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 21.09,
+        "length": 26.33,
+        "mtow": 20,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "lektro": "NIL",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": []
+      },
+      "arr": "2026-12-31T10:44",
+      "dep": "",
+      "autonomous": true,
+      "d5Orientation": null,
+      "comment": "",
+      "forced": false,
+      "stand": "A9",
+      "actualDeparture": "2026-12-31T10:45"
     }
   ],
   "plannedAircraft": {
