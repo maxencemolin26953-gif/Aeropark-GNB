@@ -5327,7 +5327,31 @@
     "CSCHR": "CL35",
     "D-AFLY": "F900"
   },
-  "parkedAircraft": {},
+  "parkedAircraft": {
+    "A9": {
+      "type": "E35L",
+      "reg": "NO-REG",
+      "category": "avion",
+      "specs": {
+        "cat": "avion",
+        "span": 21.09,
+        "length": 26.33,
+        "mtow": 20,
+        "mototok": "Non renseigné",
+        "gpu": "Non renseigné",
+        "lektro": "NIL",
+        "hydro": "N/A",
+        "parts": "",
+        "incompatiblePush": []
+      },
+      "arr": "2026-12-31T10:44",
+      "dep": "",
+      "autonomous": true,
+      "d5Orientation": null,
+      "comment": "",
+      "forced": false
+    }
+  },
   "aircraftHistory": [
     {
       "type": "C525",
